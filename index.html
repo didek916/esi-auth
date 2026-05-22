@@ -17,5 +17,21 @@
 
   </a>
 
+  <hr style="margin:40px;">
+
+  <h2>DEBUG OUTPUT</h2>
+  <pre id="output">Czekam na login...</pre>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code");
+    const state = params.get("state");
+
+    if (code) {
+      document.getElementById("output").innerText =
+        "CODE:\n" + code + "\n\nSTATE:\n" + state;
+    }
+  </script>
+
 </body>
 </html>
